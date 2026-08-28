@@ -121,3 +121,4 @@ All checks passed!
 
 $ uv run marimo check --strict notebook.py
 Sin errores.
+```
